@@ -23,6 +23,18 @@
 
 ---
 
+## 🔗 Connect with SOVO
+
+<p align="center">
+  <a href="https://www.instagram.com/sovo.in"><img src="https://img.shields.io/badge/Instagram-Follow%20us-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow SOVO on Instagram"></a>
+  <a href="https://chat.whatsapp.com/YOUR_INVITE_CODE"><img src="https://img.shields.io/badge/WhatsApp-Join%20the%20group-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Join SOVO on WhatsApp"></a>
+  <img src="https://img.shields.io/badge/Discord-Coming%20soon-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: coming soon">
+</p>
+
+<p align="center"><sub>Instagram for stories and behind-the-scenes · WhatsApp for daily chat and event updates · Discord soon for projects and collaboration</sub></p>
+
+---
+
 ## 🪐 Who we are
 
 **SOVO (Society of Visual Originators)** is a creator-driven community that brings together people from different creative fields.
@@ -58,7 +70,7 @@ Build a thriving creative ecosystem powered by creators.
 ## 🌍 The SOVO ecosystem
 
 - 🎉 **SOVO Events:** meetups, creative gatherings and experiences
-- 📸 **Community & Social Media:** showcasing creators, their work and their journeys
+- 📸 **Community & Social Media:** showcasing creators, their work and their journeys on Instagram
 - 🔗 **Creator-to-Creator Connections:** relationships across creative fields
 - 🎬 **SOVO Creatives:** real, raw and emotionally driven stories, told by our own creators
 - 🏢 **SOVO Studio:** creator-powered production and creativity-as-a-service for clients
@@ -76,24 +88,24 @@ Our purpose: create **real, raw and emotionally driven stories**, through the ey
 2. 🖐️ **On-ground creativity:** hands-on production and human storytelling, over AI-generated content
 3. 📱 **Platforms:** Instagram for photography and short-form visuals, YouTube for shows, podcasts, films and productions
 
-<p>
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
-  <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium">
+<p align="center">
+  <a href="https://www.instagram.com/sovo.in"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.youtube.com/@sovocommunity"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white" alt="Medium">
 </p>
 
 ---
 
 ## 🛠️ Craft & tools we use
 
-<p>
-  <img src="https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white" alt="Adobe Premiere Pro">
-  <img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Adobe Photoshop">
-  <img src="https://img.shields.io/badge/After%20Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white" alt="After Effects">
-  <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender">
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva">
-  <img src="https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white" alt="Dribbble">
+<p align="center">
+  <img src="https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF?style=flat-square&logo=adobepremierepro&logoColor=white" alt="Adobe Premiere Pro">
+  <img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white" alt="Adobe Photoshop">
+  <img src="https://img.shields.io/badge/After%20Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white" alt="After Effects">
+  <img src="https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white" alt="Blender">
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma">
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" alt="Canva">
+  <img src="https://img.shields.io/badge/Dribbble-EA4C89?style=flat-square&logo=dribbble&logoColor=white" alt="Dribbble">
 </p>
 
 ---
@@ -110,13 +122,14 @@ Our purpose: create **real, raw and emotionally driven stories**, through the ey
 
 - 🏆 **[SOVO Creators Dashboard](https://sovo-creators-dashboard-web.vercel.app/):** live leaderboard, events and member profiles
 
-<p>
-  <img src="https://img.shields.io/badge/SOVO%20Creators%20Dashboard-8B5CF6?style=for-the-badge&logo=firebase&logoColor=white" alt="SOVO Creators Dashboard">
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase">
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+<p align="center">
+  <img src="https://img.shields.io/badge/SOVO%20Creators%20Dashboard-8B5CF6?style=flat-square&logo=firebase&logoColor=white" alt="SOVO Creators Dashboard">
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase">
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
 </p>
 
 ---
@@ -125,10 +138,11 @@ Our purpose: create **real, raw and emotionally driven stories**, through the ey
 
 SOVO is for creators who want a place to belong. Come meet your people, bring your ideas, and help build something of your own. ✨
 
-<p>
-  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+<p align="center">
+  <a href="https://docs.google.com/forms/d/e/1FAIpQLScuvR5SYYQBhtIoNg5lJQH6ExkPxuGAvwSyaaIzdIN3aSLdGg/viewform"><img src="https://img.shields.io/badge/Join%20SOVO-Sign%20up%20form-8B5CF6?style=for-the-badge&logo=googleforms&logoColor=white" alt="Join SOVO: sign up form"></a>
+  <a href="https://www.instagram.com/sovo.in"><img src="https://img.shields.io/badge/Instagram-@sovo.in-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://chat.whatsapp.com/YOUR_INVITE_CODE"><img src="https://img.shields.io/badge/WhatsApp-Join-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+  <a href="https://github.com/sovocommunity"><img src="https://img.shields.io/badge/GitHub-SOVO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
 ---
