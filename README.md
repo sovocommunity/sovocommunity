@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="SOVO — Society of Visual Originators" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=SOVO&fontSize=90&fontAlignY=38&desc=Society%20of%20Visual%20Originators&descAlignY=60&descSize=22&animation=fadeIn" alt="SOVO header">
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=24&pause=1200&color=C084FC&center=true&vCenter=true&width=760&lines=A+creative+planet+built+by+creators%2C+for+creators.;Connect.+Create.+Collaborate.;Original+stories.+Original+worlds.+Original+IPs.;It%27s+just+the+beginning." alt="Typing tagline">
 </p>
 
 <p align="center">
@@ -135,4 +139,4 @@ SOVO is for creators who want a place to belong. Come meet your people, bring yo
 
 <p align="center"><sub>SOVO — A creative planet. Infinite possibilities. 🪐</sub></p>
 
-<p align="center"><sub>Badge styles from the <a href="https://github.com/Ileriayo/markdown-badges">markdown-badges</a> collection, built on <a href="https://shields.io">shields.io</a>.</sub></p>
+<p align="center"><sub>Header by <a href="https://github.com/kyechan99/capsule-render">capsule-render</a>, typing line by <a href="https://github.com/DenverCoder1/readme-typing-svg">readme-typing-svg</a>, badges by <a href="https://shields.io">shields.io</a>.</sub></p>
