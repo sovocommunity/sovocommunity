@@ -1,1 +1,106 @@
+import math, random
+from PIL import Image, ImageDraw, ImageFont
 
+COLS, ROWS = 96, 30
+CW, CH = 9, 17
+W, H = COLS * CW, ROWS * CH
+FRAMES = 40
+FONT = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf", 15)
+RAMP = " .:-=+*#%@"
+BG = (11, 8, 18)
+
+CX, CY = W / 2, H / 2
+R = 150.0            # planet radius in pixels
+RING_A, RING_B = 1.9 * R, 0.42 * R
+
+def lerp(a, b, t):
+    return tuple(int(a[i] + (b[i] - a[i]) * t) for i in range(3))
+
+def purple(t):
+    # dark violet -> bright lilac -> pink highlight
+    if t < 0.6:
+        return lerp((58, 18, 104), (168, 85, 247), t / 0.6)
+    return lerp((168, 85, 247), (244, 185, 255), (t - 0.6) / 0.4)
+
+def ring_color(front, t):
+    return lerp((126, 34, 206), (236, 72, 153), t) if front else lerp((70, 20, 120), (150, 50, 170), t)
+
+rng = random.Random(7)
+stars = [(rng.randrange(COLS), rng.randrange(ROWS), rng.random()) for _ in range(70)]
+
+def cell_xy(c, r):
+    return c * CW + CW / 2, r * CH + CH / 2
+
+def frame(theta, phase):
+    img = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(img)
+
+    # twinkling stars
+    for c, r, s in stars:
+        b = 0.5 + 0.5 * math.sin(phase * 2 * math.pi + s * 6.28)
+        if b > 0.55:
+            d.text((c * CW, r * CH), ".", font=FONT, fill=lerp((40, 25, 70), (190, 140, 255), b))
+
+    planet_cells = {}
+    ring_back, ring_front = [], []
+    light = (-0.45, -0.55, 0.70)
+    ln = math.sqrt(sum(v * v for v in light))
+    light = tuple(v / ln for v in light)
+
+    for r in range(ROWS):
+        for c in range(COLS):
+            px, py = cell_xy(c, r)
+            dx, dy = (px - CX) / R, (py - CY) / R
+
+            # ring: thin ellipse, tilted look via vertical squash
+            ex, ey = (px - CX) / RING_A, (py - CY) / RING_B
+            rr = math.sqrt(ex * ex + ey * ey)
+            on_ring = abs(rr - 1.0) < 0.06 * (R / RING_B) * 0.5 and not (dx * dx + dy * dy < 1.0 and dy < 0)
+            if on_ring:
+                front = dy > 0
+                shade = 0.5 + 0.5 * math.sin(theta + ex * 2.0)
+                ch = "=" if abs(rr - 1.0) < 0.02 else "-"
+                (ring_front if front else ring_back).append((c, r, ch, shade))
+
+            if dx * dx + dy * dy < 1.0:
+                z = math.sqrt(1.0 - dx * dx - dy * dy)
+                # spin the planet around its vertical axis
+                nx = dx * math.cos(theta) + z * math.sin(theta)
+                nz = -dx * math.sin(theta) + z * math.cos(theta)
+                ny = dy
+                lam = max(0.0, nx * light[0] + ny * light[1] + nz * light[2])
+                lat = math.asin(max(-1, min(1, ny)))
+                bands = 0.82 + 0.18 * math.sin(lat * 9.0)  # soft stripes
+                b = min(1.0, (0.50 + 0.50 * lam) * bands)
+                idx = max(4, min(len(RAMP) - 1, int(b * (len(RAMP) - 1))))
+                planet_cells[(c, r)] = (RAMP[idx], purple(max(0.35, b)))
+
+    def draw_cell(c, r, ch, color):
+        d.text((c * CW, r * CH), ch, font=FONT, fill=color)
+
+    for c, r, ch, s in ring_back:
+        draw_cell(c, r, ch, ring_color(False, s))
+    for (c, r), (ch, col) in planet_cells.items():
+        draw_cell(c, r, ch, col)
+    for c, r, ch, s in ring_front:
+        draw_cell(c, r, ch, ring_color(True, s))
+
+    # small orbiting moon on the ring
+    a = theta * 1.5
+    mx = CX + RING_A * math.cos(a)
+    my = CY + RING_B * math.sin(a) * 1.0
+    mc, mr = int(mx // CW), int(my // CH)
+    if 0 <= mc < COLS and 0 <= mr < ROWS:
+        front = my > CY
+        draw_cell(mc, mr, "O", (255, 170, 230) if front else (200, 120, 220))
+
+    return img
+
+frames = []
+for i in range(FRAMES):
+    t = i / FRAMES
+    frames.append(frame(2 * math.pi * t, t))
+
+frames = [f.quantize(colors=64) for f in frames]
+frames[0].save("assets/saturn.gif", save_all=True, append_images=frames[1:], duration=70, loop=0, optimize=True)
+print("saved assets/saturn.gif", W, "x", H, "frames", FRAMES)
