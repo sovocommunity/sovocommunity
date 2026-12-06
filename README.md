@@ -28,10 +28,10 @@
 <p align="center">
   <a href="https://www.instagram.com/sovo.in"><img src="https://img.shields.io/badge/Instagram-Follow%20us-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow SOVO on Instagram"></a>
   <a href="https://chat.whatsapp.com/YOUR_INVITE_CODE"><img src="https://img.shields.io/badge/WhatsApp-Join%20the%20group-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Join SOVO on WhatsApp"></a>
-  <img src="https://img.shields.io/badge/Discord-Coming%20soon-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: coming soon">
+  <a href="https://discord.gg/fwKnFVPHQD"><img src="https://img.shields.io/badge/Discord-Join%20the%20server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join SOVO on Discord"></a>
 </p>
 
-<p align="center"><sub>Instagram for stories and behind-the-scenes · WhatsApp for daily chat and event updates · Discord soon for projects and collaboration</sub></p>
+<p align="center"><sub>Instagram for stories and behind-the-scenes · WhatsApp for daily chat and event updates · Discord for projects and collaboration</sub></p>
 
 ---
 
@@ -74,7 +74,7 @@ Build a thriving creative ecosystem powered by creators.
 - 🔗 **Creator-to-Creator Connections:** relationships across creative fields
 - 🎬 **SOVO Creatives:** real, raw and emotionally driven stories, told by our own creators
 - 🏢 **SOVO Studio:** creator-powered production and creativity-as-a-service for clients
-- 💬 **Digital Community:** an always-connected network on WhatsApp, expanding to Discord
+- 💬 **Digital Community:** an always-connected network on WhatsApp and Discord
 - 🏛️ **Physical Community:** a future creative centre, a Town Hall where creators meet, work and collaborate
 - 🌠 **SOVO Infinity Scale:** the unified network that connects all of the above
 
@@ -142,6 +142,7 @@ SOVO is for creators who want a place to belong. Come meet your people, bring yo
   <a href="https://docs.google.com/forms/d/e/1FAIpQLScuvR5SYYQBhtIoNg5lJQH6ExkPxuGAvwSyaaIzdIN3aSLdGg/viewform"><img src="https://img.shields.io/badge/Join%20SOVO-Sign%20up%20form-8B5CF6?style=for-the-badge&logo=googleforms&logoColor=white" alt="Join SOVO: sign up form"></a>
   <a href="https://www.instagram.com/sovo.in"><img src="https://img.shields.io/badge/Instagram-@sovo.in-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://chat.whatsapp.com/YOUR_INVITE_CODE"><img src="https://img.shields.io/badge/WhatsApp-Join-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+  <a href="https://discord.gg/fwKnFVPHQD"><img src="https://img.shields.io/badge/Discord-Chat-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://github.com/sovocommunity"><img src="https://img.shields.io/badge/GitHub-SOVO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
